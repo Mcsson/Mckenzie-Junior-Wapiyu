@@ -1,0 +1,6 @@
+{
+  "name": "Trader Net",
+  "description": "Trader Net is a global Social Trading Platform combining social networks, marketplaces, business directories, and real-time AI Automatch to connect buyers, sellers, and service providers worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
